@@ -1,0 +1,10 @@
+{
+  "version": "7.5.0",
+  "versionCode": 1,
+  "downloadUrl": "https://github.com/FenossMods/Token/releases/download/v7.5.0/app-release.apk",
+  "forceUpdate": true,
+  "changelog": [
+    "Initial release VORLANCEE",
+    "Mandatory auto update enabled"
+  ]
+}
